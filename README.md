@@ -39,11 +39,11 @@ Analyzes the number of listings available for each bedroom category.
 
 ## Key Insights
 
-- Average prices increase as the number of bedrooms increases.
-- Six-bedroom properties have the highest average prices.
-- Airbnb prices vary significantly between zip codes.
-- Revenue remained relatively stable throughout the year, with growth toward the end of 2016.
-- One-bedroom listings make up the majority of available properties.
+- Average property prices increased steadily with bedroom count, rising from $96.2 for 1-bedroom listings to $584.8 for 6-bedroom listings (over a 6× increase).
+- One-bedroom listings dominated the market with 1,811 properties, representing approximately 70% of all listings (1,811 out of 2,580).
+- Average prices varied significantly by ZIP code, ranging from approximately $65 to over $205, highlighting strong geographic pricing differences.
+- Weekly Airbnb revenue remained relatively stable between $1.8M and $2.1M throughout most of 2016, finishing the year at its highest level of approximately $2.15M.
+- Listings with 5–6 bedrooms achieved the highest average prices ($450.0–$584.8), indicating that larger properties command substantially higher nightly rates.
 
 ## Files
 
